@@ -13,19 +13,20 @@ export function WhyChooseSection({
   whyChoose,
 }: WhyChooseSectionProps) {
   return (
-    <section className={`py-16 ${isLight ? "bg-[#2f725e]" : "bg-[#071915]"}`}>
+    <section className={`py-20 ${isLight ? "bg-[#63733a]" : "bg-[#17251e]"}`}>
       <div className="mx-auto w-full max-w-6xl px-5 md:px-8">
-        <h2 className={`${displayFontClass} text-center text-3xl ${isLight ? "text-[#fff8df]" : "text-[#fff8df]"} md:text-4xl`}>
+        <p className="mb-3 text-center text-xs font-black uppercase tracking-[0.24em] text-[#e6b653]">Alasan untuk datang lagi</p>
+        <h2 className={`${displayFontClass} text-center text-3xl text-[#f7efd9] md:text-5xl`}>
           Kenapa Memilih Naffil
         </h2>
         <div className="mt-8 grid gap-4 md:grid-cols-4">
           {whyChoose.map((item) => (
             <div
               key={item.text}
-              className={`rounded border p-4 text-center transition duration-300 hover:-translate-y-1 ${isLight ? "border-[#fff8df]/20 bg-[#fff8df]/10" : "border-[#dfff6f]/15 bg-[#10241d]"}`}
+              className={`rounded-[1.4rem] border-2 p-5 text-center transition duration-300 hover:-translate-y-1 ${isLight ? "border-[#f7efd9]/25 bg-[#f7efd9]/10" : "border-[#e6b653]/20 bg-[#24392e]"}`}
             >
               <div
-                className={`mx-auto mb-3 inline-flex h-[52px] w-[52px] items-center justify-center rounded-full border ${isLight ? "border-[#dfff6f]/70 bg-[#dfff6f] text-[#15372f]" : "border-[#dfff6f]/50 bg-[#dfff6f]/15 text-[#dfff6f]"}`}
+                className={`mx-auto mb-3 inline-flex h-[58px] w-[58px] items-center justify-center rounded-full border-2 ${isLight ? "border-[#e6b653] bg-[#e6b653] text-[#263b2d]" : "border-[#e6b653]/50 bg-[#e6b653]/15 text-[#e6b653]"}`}
               >
                 <Image
                   src={isLight ? item.iconLight : item.iconDark}
@@ -35,7 +36,7 @@ export function WhyChooseSection({
                   className="h-[26px] w-[26px]"
                 />
               </div>
-              <p className={`text-base leading-snug ${isLight ? "text-[#fff8df]" : "text-[#fff8df]/90"}`}>
+              <p className="text-base leading-snug text-[#f7efd9]">
                 {item.text}
               </p>
             </div>
