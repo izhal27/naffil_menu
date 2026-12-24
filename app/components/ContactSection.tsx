@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { FaFacebook, FaInstagram, FaTiktok } from "react-icons/fa";
+import { FaFacebook, FaInstagram, FaTiktok, FaWhatsapp } from "react-icons/fa";
+import { FiArrowUpRight } from "react-icons/fi";
 
 type ContactSectionProps = {
   isLight: boolean;
@@ -84,15 +85,22 @@ export function ContactSection({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackContactClick("reservasi_whatsapp")}
-              className={`rounded px-6 py-3 text-sm font-semibold ${
+              className={`inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-extrabold transition hover:-translate-y-0.5 ${
                 isLight
-                  ? "border-2 border-[#263b2d]/30 text-[#263b2d] hover:border-[#d84a32] hover:text-[#d84a32]"
-                  : "border-2 border-[#f7efd9]/25 text-[#f7efd9] hover:border-[#e6b653] hover:text-[#e6b653]"
+                  ? "border-2 border-[#63733a] bg-[#63733a]/10 text-[#405329] hover:bg-[#63733a]/20"
+                  : "border-2 border-[#9fbd70] bg-[#9fbd70]/10 text-[#d9edbd] hover:bg-[#9fbd70]/20"
               }`}
             >
-              Reservasi Via WhatsApp
+              <FaWhatsapp aria-hidden="true" className="text-lg" />
+              Reservasi via WhatsApp
+              <FiArrowUpRight aria-hidden="true" className="text-base" />
             </a>
           </div>
+          <p
+            className={`mt-3 text-xs ${isLight ? "text-[#263b2d]/65" : "text-[#f7efd9]/65"}`}
+          >
+            WhatsApp akan terbuka di aplikasi atau browser Anda.
+          </p>
           <div className="mt-4">
             <p
               className={`text-sm ${isLight ? "text-[#263b2d]/80" : "text-[#f7efd9]/80"}`}
