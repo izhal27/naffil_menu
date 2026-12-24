@@ -25,18 +25,18 @@ export function Header({
 }: HeaderProps) {
   return (
     <header
-      className={`fixed left-0 top-0 z-50 w-full border-b backdrop-blur transition-all duration-700 ease-in-out ${
+      className={`fixed left-0 top-0 z-50 w-full border-b-2 backdrop-blur-md transition-all duration-700 ease-in-out ${
         hideNavbar ? "-translate-y-full opacity-0" : "translate-y-0 opacity-100"
       } ${
         isLight
-          ? "border-[#2f725e]/20 bg-[#fff7df]/90 shadow-sm shadow-[#2f725e]/10"
-          : "border-[#dfff6f]/15 bg-[#071915]/80 shadow-sm shadow-black/25"
+          ? "border-[#263b2d]/15 bg-[#f7efd9]/90 shadow-sm shadow-[#263b2d]/10"
+          : "border-[#e6b653]/20 bg-[#1b2c24]/90 shadow-sm shadow-black/25"
       }`}
     >
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-3 md:px-8">
         <a
           href="#home"
-          className={`flex items-center gap-2 ${isLight ? "text-[#15372f]" : "text-[#fff8df]"}`}
+          className={`flex items-center gap-2 ${          isLight ? "text-[#263b2d]" : "text-[#f7efd9]"}`}
         >
           <Image src="/images/naffil-logo.png" alt="Naffil" width={34} height={34} />
           <span className={`${displayFontClass} text-sm md:text-base`}>
@@ -44,7 +44,7 @@ export function Header({
           </span>
         </a>
         <nav
-          className={`hidden items-center gap-6 text-xs font-semibold md:flex ${isLight ? "text-[#15372f]/80" : "text-[#fff8df]/80"}`}
+          className={`hidden items-center gap-6 text-xs font-semibold md:flex ${isLight ? "text-[#263b2d]/80" : "text-[#f7efd9]/80"}`}
         >
           <a href="#about" className={accentHoverClass}>Tentang</a>
           <a href="#menu" className={accentHoverClass}>Daftar Menu</a>
@@ -58,8 +58,8 @@ export function Header({
             onClick={onToggleMobileMenu}
             className={`rounded p-2 md:hidden ${
               isLight
-                ? "border border-[#2f725e]/25 bg-white text-[#15372f]"
-                : "border border-[#dfff6f]/20 bg-[#fff8df]/10 text-[#fff8df]"
+                ? "border-2 border-[#263b2d]/25 bg-[#fff8e8] text-[#263b2d]"
+                : "border-2 border-[#f7efd9]/20 bg-[#f7efd9]/10 text-[#f7efd9]"
             }`}
           >
             {mobileMenuOpen ? <HiX size={20} /> : <HiMenu size={20} />}
@@ -70,8 +70,8 @@ export function Header({
             onClick={onToggleTheme}
             className={`rounded p-2 transition ${
               isLight
-                ? "border border-[#2f725e]/25 bg-white text-[#15372f] hover:bg-[#edf7cf]"
-                : "border border-[#dfff6f]/20 bg-[#fff8df]/10 text-[#fff8df] hover:bg-[#dfff6f]/15"
+                ? "border-2 border-[#263b2d]/25 bg-[#fff8e8] text-[#263b2d] hover:bg-[#e8d9b7]"
+                : "border-2 border-[#f7efd9]/20 bg-[#f7efd9]/10 text-[#f7efd9] hover:bg-[#e6b653]/15"
             }`}
           >
             {isLight ? <FaMoon /> : <FaSun />}
@@ -83,8 +83,8 @@ export function Header({
         <nav
           className={`mx-5 mb-3 rounded-lg border p-3 text-sm md:hidden ${
             isLight
-              ? "border-[#2f725e]/25 bg-[#fff7df] text-[#15372f]"
-              : "border-[#dfff6f]/15 bg-[#071915] text-[#fff8df]"
+              ? "border-2 border-[#263b2d]/20 bg-[#f7efd9] text-[#263b2d]"
+              : "border-2 border-[#f7efd9]/15 bg-[#1b2c24] text-[#f7efd9]"
           }`}
         >
           <div className="flex flex-col gap-2">

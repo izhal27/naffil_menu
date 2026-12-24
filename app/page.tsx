@@ -21,26 +21,29 @@ const bodyFont = Manrope({ subsets: ["latin"], weight: ["400", "500", "700"] });
 const gallerySlides = gallery.map((src) => ({ src }));
 
 export default function Home() {
-  const [theme, setTheme] = useState<"dark" | "light">("dark");
+  const [theme, setTheme] = useState<"dark" | "light">("light");
+  const [themeLoaded, setThemeLoaded] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState(-1);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [hideNavbar, setHideNavbar] = useState(false);
 
   const isLight = theme === "light";
-  const accentTextClass = isLight ? "text-[#e5532c]" : "text-[#dfff6f]";
-  const accentSoftTextClass = isLight ? "text-[#2f725e]" : "text-[#dfff6f]";
+  const accentTextClass = isLight ? "text-[#d84a32]" : "text-[#e6b653]";
+  const accentSoftTextClass = isLight ? "text-[#63733a]" : "text-[#e6b653]";
   const accentHoverClass = isLight
-    ? "hover:text-[#e5532c]"
-    : "hover:text-[#dfff6f]";
+    ? "hover:text-[#d84a32]"
+    : "hover:text-[#e6b653]";
 
   useEffect(() => {
     const saved = window.localStorage.getItem("naffil-theme");
-    if (saved === "light") setTheme("light");
+    if (saved === "light" || saved === "dark") setTheme(saved);
+    setThemeLoaded(true);
   }, []);
 
   useEffect(() => {
+    if (!themeLoaded) return;
     window.localStorage.setItem("naffil-theme", theme);
-  }, [theme]);
+  }, [theme, themeLoaded]);
 
   useEffect(() => {
     let previousY = window.scrollY;
@@ -65,7 +68,7 @@ export default function Home() {
 
   return (
     <main
-      className={`theme-smooth ${bodyFont.className} ${isLight ? "bg-[#fff7df] text-[#15372f]" : "naffil-dark text-[#fff8df]"}`}
+      className={`theme-smooth ${bodyFont.className} ${isLight ? "bg-[#f7efd9] text-[#263b2d]" : "naffil-dark text-[#f7efd9]"}`}
     >
       <Header
         isLight={isLight}

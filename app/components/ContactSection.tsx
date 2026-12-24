@@ -24,50 +24,50 @@ export function ContactSection({
   return (
     <section
       id="contact"
-      className={`py-16 ${isLight ? "bg-[#fbf1cf]" : "bg-[#0c221c]"}`}
+      className={`py-20 ${isLight ? "bg-[#e8d9b7]" : "bg-[#24392e]"}`}
     >
       <div className="mx-auto grid w-full max-w-6xl gap-5 px-5 md:grid-cols-2 md:px-8">
         <div
-          className={`rounded border p-6 ${isLight ? "border-[#2f725e]/15 bg-[#fff8df]" : "border-[#dfff6f]/15 bg-[#10241d]"}`}
+          className={`rounded-[1.5rem] border-2 p-6 shadow-[5px_5px_0_rgba(38,59,45,0.12)] ${isLight ? "border-[#263b2d]/15 bg-[#fff8e8]" : "border-[#e6b653]/15 bg-[#1b2c24]"}`}
         >
           <h3
-            className={`${displayFontClass} text-2xl ${isLight ? "text-[#15372f]" : "text-[#fff8df]"}`}
+            className={`${displayFontClass} text-2xl ${isLight ? "text-[#263b2d]" : "text-[#f7efd9]"}`}
           >
             Kontak Kami
           </h3>
           <p
-            className={`mt-3 text-sm ${isLight ? "text-[#15372f]/75" : "text-[#fff8df]/75"}`}
+            className={`mt-3 text-sm ${isLight ? "text-[#263b2d]/75" : "text-[#f7efd9]/75"}`}
           >
             Depan Kampus 4 UNG, Moutong, Kec. Tilongkabila, Kabupaten Bone
             Bolango, Gorontalo.
           </p>
           <p
-            className={`mt-2 text-sm ${isLight ? "text-[#15372f]/75" : "text-[#fff8df]/75"}`}
+            className={`mt-2 text-sm ${isLight ? "text-[#263b2d]/75" : "text-[#f7efd9]/75"}`}
           >
             Jam Buka: 10:00 - 22:00 WITA
           </p>
           <p
-            className={`mt-2 text-sm ${isLight ? "text-[#15372f]/75" : "text-[#fff8df]/75"}`}
+            className={`mt-2 text-sm ${isLight ? "text-[#263b2d]/75" : "text-[#f7efd9]/75"}`}
           >
             WhatsApp:
           </p>
           <p
-            className={`mt-2 text-sm ${isLight ? "text-[#15372f]/75" : "text-[#fff8df]/75"}`}
+            className={`mt-2 text-sm ${isLight ? "text-[#263b2d]/75" : "text-[#f7efd9]/75"}`}
           >
             +62 852-4006-1230
           </p>
           <p
-            className={`mt-2 text-sm ${isLight ? "text-[#15372f]/75" : "text-[#fff8df]/75"}`}
+            className={`mt-2 text-sm ${isLight ? "text-[#263b2d]/75" : "text-[#f7efd9]/75"}`}
           >
             +62 821-9501-9091
           </p>
         </div>
 
         <div
-          className={`rounded border p-6 ${isLight ? "border-[#2f725e]/15 bg-[#fff8df]" : "border-[#dfff6f]/15 bg-[#10241d]"}`}
+          className={`rounded-[1.5rem] border-2 p-6 shadow-[5px_5px_0_rgba(38,59,45,0.12)] ${isLight ? "border-[#263b2d]/15 bg-[#fff8e8]" : "border-[#e6b653]/15 bg-[#1b2c24]"}`}
         >
           <p
-            className={`text-sm ${isLight ? "text-[#15372f]/75" : "text-[#fff8df]/75"}`}
+            className={`text-sm ${isLight ? "text-[#263b2d]/75" : "text-[#f7efd9]/75"}`}
           >
             Untuk daftar menu lengkap, buka PDF yang sudah tersedia.
           </p>
@@ -75,7 +75,7 @@ export function ContactSection({
             <Link
               href="/menu"
               onClick={() => trackContactClick("buka_pdf_menu")}
-              className="rounded bg-[#dfff6f] px-6 py-3 text-sm font-bold text-[#15372f] hover:bg-[#ecff9d]"
+              className="retro-button rounded-full bg-[#d84a32] px-6 py-3 text-sm font-extrabold text-[#fff8e8] shadow-[4px_4px_0_#263b2d] hover:bg-[#c43e29]"
             >
               Buka PDF Menu
             </Link>
@@ -86,8 +86,8 @@ export function ContactSection({
               onClick={() => trackContactClick("reservasi_whatsapp")}
               className={`rounded px-6 py-3 text-sm font-semibold ${
                 isLight
-                  ? "border border-[#2f725e]/30 text-[#15372f] hover:border-[#e5532c] hover:text-[#e5532c]"
-                  : "border border-[#fff8df]/25 text-[#fff8df] hover:border-[#dfff6f] hover:text-[#dfff6f]"
+                  ? "border-2 border-[#263b2d]/30 text-[#263b2d] hover:border-[#d84a32] hover:text-[#d84a32]"
+                  : "border-2 border-[#f7efd9]/25 text-[#f7efd9] hover:border-[#e6b653] hover:text-[#e6b653]"
               }`}
             >
               Reservasi Via WhatsApp
@@ -95,7 +95,7 @@ export function ContactSection({
           </div>
           <div className="mt-4">
             <p
-              className={`text-sm ${isLight ? "text-[#15372f]/80" : "text-[#fff8df]/80"}`}
+              className={`text-sm ${isLight ? "text-[#263b2d]/80" : "text-[#f7efd9]/80"}`}
             >
               Ikuti kami di media sosial
             </p>

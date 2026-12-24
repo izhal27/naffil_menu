@@ -20,7 +20,7 @@ body {
 
 .naffil-dark {
   background:
-    linear-gradient(180deg, #071915 0%, #0c221c 44%, #06110f 100%);
+    linear-gradient(180deg, #1b2c24 0%, #24392e 44%, #17251e 100%);
 }
 
 .theme-smooth,
@@ -67,6 +67,23 @@ body {
 
 .animate-float-slow {
   animation: floatSlow 5s ease-in-out infinite;
+}
+
+.retro-dots {
+  background-image: radial-gradient(rgba(38, 59, 45, 0.1) 1px, transparent 1px);
+  background-position: 0 0;
+  background-size: 18px 18px;
+}
+
+.naffil-dark .retro-dots {
+  background-image: radial-gradient(rgba(247, 239, 217, 0.08) 1px, transparent 1px);
+}
+
+.retro-button {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    background-color 180ms ease;
 }
 
 @media (min-width: 768px) {
